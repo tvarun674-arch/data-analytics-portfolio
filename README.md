@@ -19,3 +19,22 @@ python 04_churn/train.py
 
 ## Status
 Source code and reproducible data generator are published. Cloud integrations and live dashboards are not deployed. Synthetic results are illustrative, not evidence of real business impact.
+
+
+## Applied AI & Data Analytics (four additional projects)
+
+Explore the [Applied AI portfolio](applied_ai_portfolio/README.md), a single Streamlit application with four modules:
+
+1. AI-enabled Business Analytics Copilot (DuckDB read-only approved SQL; optional OpenAI/Gemini explanations and offline fallback).
+2. Economic Forecasting & Composite Risk Index (SciPy / Statsmodels).
+3. Credit Risk Prediction with Optuna (Scikit-learn).
+4. Business Anomaly Detection (Z-score, IQR, Isolation Forest).
+
+**Run locally:**
+
+```bash
+pip install -r applied_ai_portfolio/requirements.txt
+streamlit run applied_ai_portfolio/app.py
+```
+
+These modules use synthetic datasets. They are published as source code but have **not** been deployed as a live Streamlit app. Cloud / API execution still requires separate setup and verification.

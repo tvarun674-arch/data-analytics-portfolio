@@ -1,0 +1,5 @@
+name: analytics_portfolio
+version: '1.0'
+config-version: 2
+profile: analytics_portfolio
+model-paths: ['models']

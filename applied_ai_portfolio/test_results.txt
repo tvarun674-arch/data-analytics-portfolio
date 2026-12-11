@@ -1,0 +1,3 @@
+Forecast: {'holdout_mae': 0.3070346826108081, 'naive_mae': 0.35591412965497254, 'pearson_r': -0.03446557410833006, 'pearson_p': 0.7556169949756497, 'residual_normality_p': 0.7047190780914768}
+Credit: {'baseline_auc': 0.7604947526236882, 'holdout_auc': 0.7606587331334332, 'holdout_f1': 0.4, 'cv_stability': [0.7192170117185581, 0.7237466879679585, 0.7209951446793067], 'best_params': {'n_estimators': 73, 'max_depth': 2, 'min_samples_leaf': 15}}
+Anomaly flags: {'z_flag': 4, 'iqr_flag': 26, 'ml_flag': 18}
